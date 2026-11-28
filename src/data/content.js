@@ -14,7 +14,7 @@ export const profile = {
   location: "Chennai, Tamil Nadu, India",
   email: "dineshm2716@gmail.com",
   linkedin: "https://linkedin.com/in/dinesh-m-a058522a0",
-  github: "https://github.com/iamdinesh027-lang",
+  github: "https://github.com/dineshm2716-hash",
   photo: "/profile.jpeg",
   resume: "/Dinesh_M_Resume.pdf",
 };
