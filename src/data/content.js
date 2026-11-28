@@ -6,7 +6,7 @@ import {
 
 export const profile = {
   name: "Dinesh M",
-  logo: "DINESH.",
+  logo: "PORTFOLIO",
   title: "B.Tech Information Technology Student | Aspiring Software Developer",
   subtitle: "Aspiring Software Developer",
   intro:
