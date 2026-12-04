@@ -1,7 +1,7 @@
 import {
   Coffee, Braces, Terminal, FileCode, Atom, Globe, Paintbrush, Wind,
   Server, Database, Flame, Boxes, Network, Code, Palette, GitBranch, Laptop,
-  Music, LayoutDashboard, MapPinned, Users, Puzzle, MessageCircle, Clock,
+  Music, LayoutDashboard, MapPinned, Users, Puzzle, MessageCircle, Clock, Compass,
 } from "lucide-react";
 
 export const profile = {
@@ -88,6 +88,34 @@ export const skillGroups = [
 // `github` and `demo` stay empty until real URLs exist. The GitHub button then
 // falls back to the profile link and the Live Demo button is hidden.
 export const projects = [
+   {
+    title: "Grand Line AI – AI Productivity Dashboard",
+    icon: Compass,
+    tone: "sky",
+    tags: ["React", "Spring Boot", "MongoDB", "Gemini API", "JWT"],
+    points: [
+      "Built a full-stack web app with a React frontend, a Spring Boot REST API and a MongoDB Atlas database.",
+      "Integrated Google Gemini through the backend to power the AI features, with retry handling.",
+      "Secured the API with Spring Security, JWT authentication and BCrypt password hashing.",
+      "Designed a responsive interface with dark and light themes, and deployed it on Vercel, Render and Atlas.",
+    ],
+    github: "https://github.com/dineshm2716-hash/grand-line-ai",
+    demo: "https://dineshmproject2.vercel.app",
+  },
+  {
+    title: "Student ERP System",
+    icon: LayoutDashboard,
+    tone: "sky",
+    tags: ["React", "Spring Boot", "SQL", "OOP"],
+    points: [
+      "Designed a full-stack ERP system to manage student records and attendance.",
+      "Built REST APIs using Spring Boot.",
+      "Developed a responsive React interface.",
+      "Used SQL for structured data storage and retrieval.",
+    ],
+    github: "https://github.com/dineshm2716-hash/Student-erp",
+    demo: "https://dineshmproject1.vercel.app",
+  },
   {
     title: "GeoValueAnalyzer",
     icon: MapPinned,
@@ -115,20 +143,7 @@ export const projects = [
     github: "",
     demo: "",
   },
-  {
-    title: "Student ERP System",
-    icon: LayoutDashboard,
-    tone: "sky",
-    tags: ["React", "Spring Boot", "SQL", "OOP"],
-    points: [
-      "Designed a full-stack ERP system to manage student records and attendance.",
-      "Built REST APIs using Spring Boot.",
-      "Developed a responsive React interface.",
-      "Used SQL for structured data storage and retrieval.",
-    ],
-    github: "",
-    demo: "",
-  },
+  
 ];
 
 export const education = [
